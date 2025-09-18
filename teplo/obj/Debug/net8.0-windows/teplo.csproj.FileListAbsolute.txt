@@ -1,0 +1,82 @@
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\teplo.exe
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\teplo.deps.json
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\teplo.runtimeconfig.json
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\teplo.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\teplo.pdb
+C:\Users\User\Desktop\teplo\teplo\obj\Debug\net8.0-windows\teplo.Form1.resources
+C:\Users\User\Desktop\teplo\teplo\obj\Debug\net8.0-windows\teplo.csproj.GenerateResource.cache
+C:\Users\User\Desktop\teplo\teplo\obj\Debug\net8.0-windows\teplo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\teplo\teplo\obj\Debug\net8.0-windows\teplo.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\teplo\teplo\obj\Debug\net8.0-windows\teplo.AssemblyInfo.cs
+C:\Users\User\Desktop\teplo\teplo\obj\Debug\net8.0-windows\teplo.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\teplo\teplo\obj\Debug\net8.0-windows\teplo.dll
+C:\Users\User\Desktop\teplo\teplo\obj\Debug\net8.0-windows\refint\teplo.dll
+C:\Users\User\Desktop\teplo\teplo\obj\Debug\net8.0-windows\teplo.pdb
+C:\Users\User\Desktop\teplo\teplo\obj\Debug\net8.0-windows\teplo.genruntimeconfig.cache
+C:\Users\User\Desktop\teplo\teplo\obj\Debug\net8.0-windows\ref\teplo.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\System.Windows.Forms.DataVisualization.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\User\Desktop\teplo\teplo\obj\Debug\net8.0-windows\teplo.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\teplo\teplo\obj\Debug\net8.0-windows\teplo.csproj.Up2Date
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\OxyPlot.dll
+C:\Users\User\Desktop\teplo\teplo\bin\Debug\net8.0-windows\OxyPlot.WindowsForms.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\teplo.exe
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\teplo.deps.json
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\teplo.runtimeconfig.json
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\teplo.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\teplo.pdb
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\System.Windows.Forms.DataVisualization.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\OxyPlot.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\OxyPlot.WindowsForms.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\bin\Debug\net8.0-windows\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\obj\Debug\net8.0-windows\teplo.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\obj\Debug\net8.0-windows\teplo.Form1.resources
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\obj\Debug\net8.0-windows\teplo.csproj.GenerateResource.cache
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\obj\Debug\net8.0-windows\teplo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\obj\Debug\net8.0-windows\teplo.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\obj\Debug\net8.0-windows\teplo.AssemblyInfo.cs
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\obj\Debug\net8.0-windows\teplo.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\obj\Debug\net8.0-windows\teplo.csproj.Up2Date
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\obj\Debug\net8.0-windows\teplo.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\obj\Debug\net8.0-windows\refint\teplo.dll
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\obj\Debug\net8.0-windows\teplo.pdb
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\obj\Debug\net8.0-windows\teplo.genruntimeconfig.cache
+C:\Users\User\Desktop\5 семестр\6 semester\teplo\teplo\obj\Debug\net8.0-windows\ref\teplo.dll
